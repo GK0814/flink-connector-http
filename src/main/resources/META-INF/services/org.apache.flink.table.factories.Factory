@@ -1,0 +1,2 @@
+org.apache.flink.connector.http.HttpDynamicTableSourceFactory
+org.apache.flink.connector.http.HttpDynamicTableSinkFactory
